@@ -103,9 +103,3 @@ Verilog HDL · MATLAB · Fixed-point inference · Leaky ReLU · FSM/datapath arc
 ## Data attribution
 
 This project uses the [Semeion Handwritten Digit dataset](https://archive.ics.uci.edu/dataset/178/semeion+handwritten+digit) from the UCI Machine Learning Repository (DOI: [10.24432/C5SC8V](https://doi.org/10.24432/C5SC8V)), made available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The source dataset was not authored by the repository maintainer. See [data attribution](dataset/README.md).
-
-## Notes on rights and reproducibility
-
-The source ZIP included Cadence academic standard-cell characterization libraries and a routed GDS file. The **public-ready package excludes the technology libraries, binary tool databases, and GDS geometry** until redistribution rights are established. All supplied RTL, data, MATLAB code, synthesized netlist, and selected result screenshots are retained without silently claiming missing verification passes.
-
-No overall license is assigned to the design files in this repository. The original contributors' permissions should be confirmed before granting third-party reuse rights.
