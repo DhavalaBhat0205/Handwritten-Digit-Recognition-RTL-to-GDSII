@@ -102,4 +102,4 @@ Verilog HDL · MATLAB · Fixed-point inference · Leaky ReLU · FSM/datapath arc
 
 ## Data attribution
 
-This project uses the [Semeion Handwritten Digit dataset](https://archive.ics.uci.edu/dataset/178/semeion+handwritten+digit) from the UCI Machine Learning Repository (DOI: [10.24432/C5SC8V](https://doi.org/10.24432/C5SC8V)), made available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The source dataset was not authored by the repository maintainer. See [data attribution](dataset/README.md).
+This project uses the [Semeion Handwritten Digit dataset](https://archive.ics.uci.edu/dataset/178/semeion+handwritten+digit) from the UCI Machine Learning Repository (DOI: [10.24432/C5SC8V](https://doi.org/10.24432/C5SC8V)), made available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). 
